@@ -54,76 +54,52 @@
       <div class="section-divider"></div>
       <div class="partners-grid">
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/1-1.png')}}" alt="">
-          <!--<div class="partner-flag">🇺🇸</div>-->
-          <!--<div class="partner-name">Safe Boats International</div>-->
-          <!--<div class="partner-origin">USA</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/kongsberg.png')}}" alt="Kongsberg">
         </div>
         <div class="partner-card">
-              <img src="{{asset(assetLink().'/images/marin/pat/new/2-1.png')}}" alt="">
-          <!--<div class="partner-flag">🇳🇴</div>-->
-          <!--<div class="partner-name">Kongsberg Maritime</div>-->
-          <!--<div class="partner-origin">Norway</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/cincinnati.png')}}" alt="Cincinnati Machines">
         </div>
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/3-1.png')}}" alt="">
-          <!--<div class="partner-flag">🇬🇧</div>-->
-          <!--<div class="partner-name">Ajax Machine Tools</div>-->
-          <!--<div class="partner-origin">United Kingdom</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/jetpower.png')}}" alt="Jetpower Aviation">
         </div>
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/4-1.png')}}" alt="">
-          <!--<div class="partner-flag">🇩🇰</div>-->
-          <!--<div class="partner-name">AMC-SCHOU</div>-->
-          <!--<div class="partner-origin">Denmark</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/safe-boats.png')}}" alt="Safe Boats">
         </div>
         <div class="partner-card">
-          <img src="{{asset(assetLink().'/images/marin/pat/new/5-1.png')}}" alt="">
-          <!--<div class="partner-flag">🇩🇪</div>-->
-          <!--<div class="partner-name">Dräger</div>-->
-          <!--<div class="partner-origin">Germany</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/sany.png')}}" alt="SANY">
         </div>
         <div class="partner-card">
-           <img src="{{asset(assetLink().'/images/marin/pat/new/6-1.png')}}" alt="">
-          <!--<div class="partner-flag">🇺🇸</div>-->
-          <!--<div class="partner-name">Cincinnati Machines</div>-->
-          <!--<div class="partner-origin">USA</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/amc-schou.png')}}" alt="AMC-SCHOU">
         </div>
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/8-1.png')}}" alt="">
-          <!--<div class="partner-flag">🇫🇷</div>-->
-          <!--<div class="partner-name">Colly Bombled</div>-->
-          <!--<div class="partner-origin">France</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/brodie.png')}}" alt="Brodie International">
         </div>
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/9.png')}}" alt="">
-          <!--<div class="partner-flag">🇸🇬</div>-->
-          <!--<div class="partner-name">Index-Cool</div>-->
-          <!--<div class="partner-origin">Singapore</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/evident.png')}}" alt="Evident">
         </div>
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/10.png')}}" alt="">
-          <!--<div class="partner-flag">🇰🇷</div>-->
-          <!--<div class="partner-name">VOLTZWING</div>-->
-          <!--<div class="partner-origin">South Korea</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/sika.png')}}" alt="SIKA">
         </div>
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/11.png')}}" alt="">
-          <!--<div class="partner-flag">🇰🇷</div>-->
-          <!--<div class="partner-name">ciiz Co., Ltd.</div>-->
-          <!--<div class="partner-origin">South Korea</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/beacon.png')}}" alt="Beacon">
         </div>
         <div class="partner-card">
-          <!--<div class="partner-flag">🇨🇳</div>-->
-          <!--<div class="partner-name">BEACON</div>-->
-          <!--<div class="partner-origin">China</div>-->
-           <img src="{{asset(assetLink().'/images/marin/pat/new/14.png')}}" alt="">
+          <img src="{{asset(assetLink().'/images/marin/pat/new/ajax.png')}}" alt="Ajax">
         </div>
         <div class="partner-card">
-             <img src="{{asset(assetLink().'/images/marin/pat/new/16.png')}}" alt="">
-          <!--<div class="partner-flag">🌏</div>-->
-          <!--<div class="partner-name">SANY</div>-->
-          <!--<div class="partner-origin">International</div>-->
+          <img src="{{asset(assetLink().'/images/marin/pat/new/mes.png')}}" alt="Marine Electronics Service">
+        </div>
+        <div class="partner-card">
+          <img src="{{asset(assetLink().'/images/marin/pat/new/saj.png')}}" alt="SAJ">
+        </div>
+        <div class="partner-card">
+          <img src="{{asset(assetLink().'/images/marin/pat/new/optimal.png')}}" alt="Optimal">
+        </div>
+        <div class="partner-card">
+          <img src="{{asset(assetLink().'/images/marin/pat/new/barrun-group.png')}}" alt="Barrun Group">
+        </div>
+        <div class="partner-card">
+          <img src="{{asset(assetLink().'/images/marin/pat/new/teknogreen.jpg')}}" alt="TeknoGreen">
         </div>
       </div>
     </div>

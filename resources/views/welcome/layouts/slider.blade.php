@@ -35,8 +35,8 @@
         <div class="lbl">Years Business<br>Execution</div>
       </div>
       <div class="hero-stat">
-        <div class="num">6</div>
-        <div class="lbl">Patrol Vessels<br>Delivered</div>
+        <div class="num">5+</div>
+        <div class="lbl">Years Ship Building<br>Experience</div>
       </div>
     </div>
     <div class="scroll-indicator">

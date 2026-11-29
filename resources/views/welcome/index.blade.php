@@ -130,14 +130,14 @@
           </div>
         </div>
         <div class="cap-card">
-          <div class="cap-icon"><i class="fas fa-helicopter"></i></div>
+          <div class="cap-icon"><i class="fas fa-ship"></i></div>
           <div>
               <h4>Shipbuilding & Fabrication Support</h4>
               <p>Material sourcing, supervision, and integration</p>
           </div>
         </div>
         <div class="cap-card">
-          <div class="cap-icon"><i class="fas fa-water"></i></div>
+          <div class="cap-icon"><i class="fas fa-helicopter"></i></div>
           <div>
                 <h4>Naval Aviation Support</h4>
                 <p>Spare supply and certified repair coordination</p>
@@ -231,70 +231,85 @@
     </div>
     <div class="container">
         <div class="partner-sldier">
-            
+
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/1-1.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/kongsberg.png')}}" alt="Kongsberg">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/2-1.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/cincinnati.png')}}" alt="Cincinnati Machines">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/3-1.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/jetpower.png')}}" alt="Jetpower Aviation">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/4-1.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/safe-boats.png')}}" alt="Safe Boats">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/5-1.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/sany.png')}}" alt="SANY">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/6-1.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/amc-schou.png')}}" alt="AMC-SCHOU">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/8-1.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/brodie.png')}}" alt="Brodie International">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/9.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/evident.png')}}" alt="Evident">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/10.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/sika.png')}}" alt="SIKA">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/11.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/beacon.png')}}" alt="Beacon">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/14.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/ajax.png')}}" alt="Ajax">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/16.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/mes.png')}}" alt="Marine Electronics Service">
                 </div>
             </div>
             <div class="slick-box">
                 <div class="panterSlideBox">
-                     <img src="{{asset(assetLink().'/images/marin/pat/new/17.png')}}" alt="">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/saj.png')}}" alt="SAJ">
+                </div>
+            </div>
+            <div class="slick-box">
+                <div class="panterSlideBox">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/optimal.png')}}" alt="Optimal">
+                </div>
+            </div>
+            <div class="slick-box">
+                <div class="panterSlideBox">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/barrun-group.png')}}" alt="Barrun Group">
+                </div>
+            </div>
+            <div class="slick-box">
+                <div class="panterSlideBox">
+                     <img src="{{asset(assetLink().'/images/marin/pat/new/teknogreen.jpg')}}" alt="TeknoGreen">
                 </div>
             </div>
             

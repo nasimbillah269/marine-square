@@ -163,14 +163,126 @@
     margin: 0;
 }
 
+/* --- Clickable service cards --- */
+a.diving-service-link { display: block; height: 100%; text-decoration: none; color: inherit; }
+.diving-text-content { flex: 1; }
+.diving-card-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0F8C8C;
+    letter-spacing: .3px;
+}
+.diving-card-more i { font-size: 11px; transition: transform .3s ease; }
+.diving-service-card:hover .diving-card-more i { transform: translateX(4px); }
+.diving-services-hint {
+    text-align: center;
+    font-size: 14px;
+    color: #5a6a7a;
+    margin-bottom: 10px;
+}
+.diving-services-hint i { color: #c0392b; margin-right: 6px; }
+
+/* --- Advisor & Company Profile --- */
+.diving-advisor {
+    background: #fff;
+    border-radius: 20px;
+    border: 1px solid rgba(15, 140, 140, 0.12);
+    box-shadow: 0 10px 30px rgba(11, 45, 86, 0.06);
+    padding: 40px;
+    margin-bottom: 60px;
+}
+.diving-advisor-img {
+    width: 260px;
+    height: 260px;
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 6px solid #0b2d56;
+    box-shadow: 0 0 0 8px rgba(15, 140, 140, 0.15);
+    overflow: hidden;
+    background: #f4f6f9;
+}
+.diving-advisor-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.diving-advisor-label {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #0F8C8C;
+    margin-bottom: 6px;
+}
+.diving-advisor-name { font-size: 28px; font-weight: 700; color: #0b2d56; margin-bottom: 4px; }
+.diving-advisor-role { font-size: 15px; font-weight: 600; color: #104b7c; margin-bottom: 2px; }
+.diving-advisor-sub { font-size: 14px; color: #5a6a7a; margin-bottom: 18px; }
+.diving-advisor-text {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #4a5a6a;
+    border-left: 4px solid #0b2d56;
+    background: #f4f6f9;
+    padding: 16px 20px;
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 24px;
+    text-align: justify;
+}
+.diving-profile-box {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: linear-gradient(90deg, #0b2d56, #104b7c);
+    border-radius: 14px;
+    padding: 18px 22px;
+    color: #fff;
+}
+.diving-profile-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    color: #ff6b6b;
+    flex-shrink: 0;
+}
+.diving-profile-info { flex: 1; }
+.diving-profile-info h6 { font-size: 16px; font-weight: 700; margin: 0 0 4px; color: #fff; }
+.diving-profile-info span { font-size: 12.5px; color: rgba(255, 255, 255, 0.7); }
+.diving-profile-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    color: #0b2d56 !important;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 11px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: all .3s ease;
+}
+.diving-profile-btn:hover { background: #0F8C8C; color: #fff !important; }
+
 /* --- 4. Responsive Adjustments --- */
 @media (max-width: 991px) {
     .diving-conclusion-banner { flex-direction: column; text-align: center; padding: 30px 20px; }
+    .diving-advisor { padding: 30px 20px; }
+    .diving-advisor-col { text-align: center; }
+    .diving-advisor-text { text-align: left; }
 }
 
 @media (max-width: 768px) {
     .diving-title { font-size: 28px; }
     .diving-service-card { flex-direction: column; text-align: center; padding: 25px 20px; gap: 15px; }
+    .diving-advisor-img { width: 200px; height: 200px; }
+    .diving-advisor-name { font-size: 24px; }
+    .diving-profile-box { flex-direction: column; text-align: center; }
 }
 
 /* --- Fade In Animation --- */
@@ -221,49 +333,66 @@
                 </p>
             </div>
 
+            @php
+                $divingProfilePdf = asset(assetLink().'/files/nishi-salvage-diving-profile.pdf');
+                $divingServices = [
+                    ['icon' => 'fa-search-location', 'title' => 'Underwater Inspection & Survey', 'text' => 'Class-approved in-water surveys of hull, propeller, rudder and sea chest using CCTV, ROV and sonar.'],
+                    ['icon' => 'fa-life-ring', 'title' => 'Salvage & Wreck Removal', 'text' => 'Rapid-response salvage, refloating, towing and wreck removal backed by 3600 & 3200 BHP tugboats.'],
+                    ['icon' => 'fa-ship', 'title' => 'Ship Repair & Hull Services', 'text' => 'Blanking, plugging, cofferdam installation, hull cleaning, propeller polishing and entanglement clearing.'],
+                    ['icon' => 'fa-fire', 'title' => 'Underwater Welding & Cutting', 'text' => 'Marine construction and repair including underwater welding, cutting and SPSP removal up to 30 m depth.'],
+                    ['icon' => 'fa-water', 'title' => 'River Training Works', 'text' => 'Erosion control, flood management and infrastructure protection including flexmat mattress installation.'],
+                    ['icon' => 'fa-hard-hat', 'title' => 'Subsea Engineering & Consultancy', 'text' => 'Subsea engineering, project management, risk assessment and compliance-related diving support.'],
+                ];
+            @endphp
+
+            <!-- Strategic Advisor & Company Profile -->
+            <div class="diving-advisor ms-fade-in">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-4 diving-advisor-col">
+                        <div class="diving-advisor-img">
+                            <img src="{{asset(assetLink().'/images/marin/capt-zamshed-ali-v3.webp')}}" alt="Capt. Zamshed Ali (Retd.)">
+                        </div>
+                    </div>
+                    <div class="col-lg-8 diving-advisor-col">
+                        <div class="diving-advisor-label">Strategic Advisor</div>
+                        <h3 class="diving-advisor-name">Capt. Zamshed Ali (Retd.)</h3>
+                        <div class="diving-advisor-role">Strategic Advisor – Marine, Naval &amp; Offshore Operations</div>
+                        <div class="diving-advisor-sub">Nishi Salvage &amp; Diving &nbsp;|&nbsp; Former Captain, Bangladesh Navy</div>
+                        <p class="diving-advisor-text">
+                            Capt. Zamshed Ali brings decades of naval leadership and operational experience in maritime safety, ship operations, marine engineering support, and defense-standard compliance. He advises Nishi Salvage &amp; Diving on strategic development, complex offshore and subsea projects, class and regulatory alignment, and international client engagement.
+                        </p>
+                        <div class="diving-profile-box">
+                            <div class="diving-profile-icon"><i class="fas fa-file-pdf"></i></div>
+                            <div class="diving-profile-info">
+                                <h6>Nishi Salvage &amp; Diving – Company Profile</h6>
+                                <span>Approved by BV, DNV, LR, IRS, KR, ABS, RINA, NKK &amp; ISO certified</span>
+                            </div>
+                            <a href="{{$divingProfilePdf}}" target="_blank" rel="noopener" class="diving-profile-btn">
+                                <i class="fas fa-external-link-alt"></i> View Profile
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Services Interlocking Grid -->
             <div class="diving-services-wrapper mt-5">
+                <p class="diving-services-hint ms-fade-in"><i class="fas fa-file-pdf"></i>Click any service to view details in the company profile</p>
                 <div class="row g-4">
-                    <!-- Service 1 -->
+                    @foreach($divingServices as $service)
                     <div class="col-lg-6 ms-fade-in">
-                        <div class="diving-service-card">
-                            <div class="diving-icon-box"><i class="fas fa-search-location"></i></div>
-                            <div class="diving-text-content">
-                                <h5>Inspection & Survey</h5>
-                                <p>Underwater inspection and survey</p>
+                        <a href="{{$divingProfilePdf}}" target="_blank" rel="noopener" class="diving-service-link">
+                            <div class="diving-service-card">
+                                <div class="diving-icon-box"><i class="fas {{$service['icon']}}"></i></div>
+                                <div class="diving-text-content">
+                                    <h5>{{$service['title']}}</h5>
+                                    <p>{{$service['text']}}</p>
+                                    <span class="diving-card-more">View in Profile <i class="fas fa-arrow-right"></i></span>
+                                </div>
                             </div>
-                        </div>
+                        </a>
                     </div>
-                    <!-- Service 2 -->
-                    <div class="col-lg-6 ms-fade-in">
-                        <div class="diving-service-card">
-                            <div class="diving-icon-box"><i class="fas fa-life-ring"></i></div>
-                            <div class="diving-text-content">
-                                <h5>Salvage & Recovery</h5>
-                                <p>Salvage and recovery operations</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Service 3 -->
-                    <div class="col-lg-6 ms-fade-in">
-                        <div class="diving-service-card">
-                            <div class="diving-icon-box"><i class="fas fa-tools"></i></div>
-                            <div class="diving-text-content">
-                                <h5>Hull & Propeller</h5>
-                                <p>Hull cleaning and propeller polishing</p>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Service 4 -->
-                    <div class="col-lg-6 ms-fade-in">
-                        <div class="diving-service-card">
-                            <div class="diving-icon-box"><i class="fas fa-fire"></i></div>
-                            <div class="diving-text-content">
-                                <h5>Cutting, Welding & NDT</h5>
-                                <p>Underwater cutting, welding, and NDT</p>
-                            </div>
-                        </div>
-                    </div>
+                    @endforeach
                 </div>
             </div>
 
